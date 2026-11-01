@@ -17,16 +17,13 @@
 | `mikan_unsubscribe` | 取消订阅 |
 | `mikan_logout` | 退出并清 cookie |
 
-## 账号
+## 凭据
 
-按顺序找：
+统一放在 `~/.dsh/.env`（KEY=VALUE，0600），插件里只写 `credentialFile` 指过去。
+本插件用的键：`MIKAN_USERNAME` / `MIKAN_PASSWORD`。
 
-1. 配置里的 `username` / `password`；
-2. `credentialFile`（默认空）；
-3. `~/.dsh/mikan-credentials.txt`（0600，现在用的就是这个）。
+老的两行格式「第一行用户名、第二行密码」仍然认，但不再是主通道。
 
-文件内容两行——用户名、密码；也吃 `username=` / `password=` 的 KEY=VALUE 形式。
-`~/mikan.txt` 已于 2026-11-01 删除，密码不再放家目录根下。
 
 ## 版权
 
