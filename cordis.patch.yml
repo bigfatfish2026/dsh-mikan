@@ -1,0 +1,15 @@
+# dsh-mikan — 蜜柑计划（mikanani.me）账号向工具
+#
+# 工具：mikan_login / mikan_me / mikan_lists / mikan_search / mikan_bangumi /
+#       mikan_episodes / mikan_episode / mikan_subscribe / mikan_unsubscribe / mikan_logout
+#
+# 账号不写在这里（仓库会进 git）：默认从 ~/mikan.txt 读，两行——用户名、密码。
+# cookie 落在 ~/.dsh/mikan-cookies.json（0600），登录一次能用很久。
+- insert:
+    - id: dsh-mikan
+      name: 'dsh-mikan'
+      config:
+        baseUrl: https://mikanani.me
+        credentialFile: ~/mikan.txt
+        cookieFile: ~/.dsh/mikan-cookies.json
+        timeoutMs: 15000

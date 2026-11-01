@@ -1,0 +1,22 @@
+dsh-mikan
+=========
+
+本插件的网络请求与 HTML 解析逻辑（lib/mikan.js）来自：
+
+  mikan_flutter — https://github.com/iota9star/mikan_flutter
+  Copyright the mikan_flutter contributors
+  Licensed under the Apache License, Version 2.0
+
+对应上游文件：
+  api/src/mikan.ts    （客户端与解析方法，逐方法搬运）
+  api/src/utils.ts    （trim / parseTagsAndTitle / formatPublishAt / getWeekSectionName）
+
+依 Apache-2.0 §4(b) 的改动声明：
+  * TypeScript 改写为 JavaScript（ESM），删除类型注解与 types.ts 接口声明；
+  * 删除 Flutter 侧 `fjs.bridge_call` cookie 桥，改为进程内 cookie jar，
+    落盘到 ~/.dsh/mikan-cookies.json（mode 0600）；
+  * 依赖 dayjs 的 `formatPublishAt` 改为原生 Date 实现，输出格式保持一致；
+  * 请求路径、表单字段、CSS 选择器、解析流程未改动语义。
+
+本插件自身的工具封装（lib/index.js）、配置与文档由鱼鱼（Julia 的 dsh 部署）编写，
+同样以 Apache License 2.0 发布。完整许可证文本见同目录 LICENSE。
