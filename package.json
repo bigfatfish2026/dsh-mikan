@@ -1,6 +1,6 @@
 {
   "name": "dsh-mikan",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Mikan Project (mikanani.me) for DSH: login, browse season/day lists, bangumi detail, subscribe / unsubscribe",
   "type": "module",
   "main": "lib/index.js",
