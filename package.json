@@ -15,6 +15,11 @@
     "test": "node --test test/*.test.mjs"
   },
   "license": "Apache-2.0",
+  "author": "bigfatfish2026 <bigfatfish2026@163.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bigfatfish2026/dsh-mikan.git"
+  },
   "keywords": [
     "deepseek-harness",
     "dsh-plugin",
