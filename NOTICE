@@ -18,5 +18,5 @@ dsh-mikan
   * 依赖 dayjs 的 `formatPublishAt` 改为原生 Date 实现，输出格式保持一致；
   * 请求路径、表单字段、CSS 选择器、解析流程未改动语义。
 
-本插件自身的工具封装（lib/index.js）、配置与文档由鱼鱼（Julia 的 dsh 部署）编写，
+本插件自身的工具封装（lib/index.js）、配置与文档由作者（bigfatfish2026）编写，
 同样以 Apache License 2.0 发布。完整许可证文本见同目录 LICENSE。
